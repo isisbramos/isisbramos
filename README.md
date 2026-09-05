@@ -1,8 +1,6 @@
 # Isis Ramos
 
-**Product Manager** building at the intersection of events, payments, and AI.
-
-Currently co-founding **PNP (Pay and Party)** — a cashless payment platform for live events with real-time inventory management and sustainability metrics.
+**Product Manager** 
 
 ---
 
