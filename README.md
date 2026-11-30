@@ -19,7 +19,6 @@ o que estou fazendo esta semana fica no **[/agora](https://isisramos.com.br/agor
 
 ## antes disso
 
-- **[leadster activate](https://github.com/isisbramos/leadster-activate-case)** — o case de produto que virou meu trabalho na informa: um agente de ia que qualifica leads pelo whatsapp e agenda reuniões para expositores de feiras.
 - **pnp · pay and party** — plataforma cashless de gestão de eventos. estive no projeto desde o início e completei a construção do sistema. [protótipo da experiência do público →](https://github.com/isisbramos/pnp-prototype)
 
 ## de onde eu venho
