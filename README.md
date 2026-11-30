@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="isis ramos · product manager em são paulo · isisramos.com.br" width="100%">
 </a>
 
-sou isis ramos, product manager em são paulo. hoje sou product specialist na **informa markets**, onde cuido de um produto de ia: traduzo um processo comercial em regras e conversas que um agente consegue seguir, e meço se essas conversas viram resultado.
+Sou Isis Ramos, product manager em são paulo. hoje sou product specialist na **informa markets**, onde cuido de um produto de ia: traduzo um processo comercial em regras e conversas que um agente consegue seguir, e meço se essas conversas viram resultado.
 
 trabalho no cruzamento de geografia, produto, filosofia e sistemas de ia. daí saem os projetos pessoais abaixo. a casa deles é o meu site, **[isisramos.com.br](https://isisramos.com.br)** — aqui fica o código.
 
